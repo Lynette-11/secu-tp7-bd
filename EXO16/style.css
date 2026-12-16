@@ -1,0 +1,190 @@
+body {
+    font-family: Calibri, Arial, sans-serif;
+}
+
+
+
+#table_container {
+    width: 80%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #dddddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #1e99db;
+    color: black;
+}
+
+.col_number {
+    width: 10%;
+}
+
+.col_text {
+    width: 25%;
+}
+
+.col_chkbox {
+    width: 15%;
+}
+
+
+.row {
+    background-color: white;
+}
+
+
+
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eeeeee;
+    padding: 10px 8px;
+    margin-top: 1px;
+    border: 1px solid #dddddd;
+    color: #555555;
+}
+
+#container_summary p {
+    margin: 0;
+    font-family: Calibri, sans-serif;
+    font-size: 12px;
+}
+
+
+
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    margin-top: 1px;
+    border: 1px solid #dddddd;
+    padding: 15px;
+}
+
+#container_btn form {
+    margin: 0;
+}
+
+
+
+.btn {
+    display: inline-block;
+    padding: 7px 10px;
+    border: none;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-console {
+    background-color: #b8860b;
+}
+
+.btn-delete {
+    background-color: #e31b23;
+}
+
+.btn-add {
+    background-color: #0a0;
+}
+
+.btn-blue {
+    background-color: black ;
+    color: white;
+    padding: 7px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+
+#form_container {
+    width: 420px;
+    max-width: 100%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+}
+
+#form_container label {
+    color: black;
+    font-weight: bold;
+}
+
+#form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form_group {
+    margin-bottom: 12px;
+}
+
+.form_label {
+    display: inline-block;
+    width: 70px;
+    font-weight: bold;
+}
+
+.form_field {
+    width: 250px;
+    padding: 6px;
+    border: 1px solid #aaaaaa;
+}
+
+.form_buttons {
+    margin-top: 20px;
+}
+
+.error {
+    color: #cc0000;
+    font-weight: bold;
+}
+
+
+
+.json-box {
+    padding: 15px;
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    word-wrap: break-word;
+}
+
+
+
+.controls {
+    text-align: right;
+    padding: 15px 8px;
+}
+
+.form_buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
